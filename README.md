@@ -38,7 +38,8 @@ tools that truly solve the problem — scalable and secure.
 ## Tooling
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logoColor=white)
+![Kiro](https://img.shields.io/badge/Kiro-7B2FF7?style=for-the-badge&logoColor=white)
 
 ---
 
